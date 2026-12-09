@@ -18,7 +18,7 @@ export const portfolioToolDeclarations: FunctionDeclaration[] = [
   {
     name: "get_project",
     description:
-      "Get details for one featured project by name (e.g. TorecaQuest, Chakku, FRANCE BED).",
+      "Get details for one featured project by name (e.g. TorecaQuest, mouy.link, Chakku, FRANCE BED).",
     parameters: {
       type: Type.OBJECT,
       properties: {

@@ -151,6 +151,25 @@ export const featuredProjects: Project[] = [
     ],
   },
   {
+    title: "mouy.link",
+    group: "personal",
+    category: "Social commerce storefront builder",
+    date: "Oct 2026 - Present",
+    description:
+      "A one-link storefront builder for Cambodian social media sellers: a single mouy.link/shop URL for Facebook, TikTok, Instagram, or Telegram bios, with styled templates, products added from a phone camera, USD/riel pricing, and stock states including pre-order.",
+    impact:
+      "As solo founder, I build and market the product end to end. Sellers can launch an online shop in a few minutes, with orders delivered straight to their Telegram via a bot — no customer account needed — plus QR codes, traffic analytics, and Khmer/English support.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Telegram Bot",
+      "Cloudflare",
+      "Railway",
+    ],
+    link: "https://mouy.link",
+  },
+  {
     title: "Chakku",
     group: "personal",
     category: "Developer utility tool",
