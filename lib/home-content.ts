@@ -137,7 +137,7 @@ export const featuredProjects: Project[] = [
     title: "FRANCE BED",
     group: "professional",
     category: "AI product search platform",
-    date: "Beta · 2026 - Present",
+    date: "Launched Dec 2026 · 2026 - Present",
     description:
       "Developed an AI-powered multimodal product search system supporting text and image queries for a catalog of ~150K products, using embeddings and GCP Vector Search. Designed the product embedding pipeline (fields to embed, metadata, filtering/retrieval) and migrated from text-embedding-005 to Gemini Embedding 2.",
     impact:
